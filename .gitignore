@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# App Specific
+temp_scan/
+*.pdf
+*.png
+*.pnm
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
